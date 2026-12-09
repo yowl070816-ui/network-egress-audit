@@ -1,0 +1,4 @@
+interface:
+  display_name: "Network Egress Audit"
+  short_description: "Check network egress, address exposure, and path MTU"
+  default_prompt: "Use $network-egress-audit to diagnose inconsistent network egress or stalled transfers in my test environment."
