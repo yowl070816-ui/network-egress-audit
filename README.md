@@ -1,6 +1,24 @@
 # Claude 使用与账号风险指南
 
-一份独立整理的 Claude 使用指南和两次账号停用后的复盘。覆盖地区与资格、登录和服务故障、账号申诉，以及获授权网络中的连接诊断。
+根据作者实际使用 Claude 时的配置、排障和账号停用经历整理。原配置和交接笔记由 DeepSeek 协助完成。
+
+## 三步上手
+
+1. 看实际所在地是否受支持，核对官方登录、订阅和使用要求。
+2. 按现象判断服务、账号、订阅或连接出了什么问题，记录提示与影响范围。
+3. 账号明确停用时走官方申诉。连接故障按 [Skill](skills/network-egress-audit/SKILL.md) 复测，每次变更一个变量。
+
+## 正文目录
+
+| 章节 | 内容 |
+| --- | --- |
+| [01 · 账号停用案例](skills/network-egress-audit/references/01-account-case.md) | 两次停用、同一出口的误判和证据边界 |
+| [02 · 网络和客户端环境](skills/network-egress-audit/references/02-network-environment.md) | 出口、DNS、WebRTC、IPv6 和 MTU |
+| [03 · 日常使用与日志](skills/network-egress-audit/references/03-usage-and-logs.md) | 按实际现象分辨报错和账号告警 |
+| [04 · 支付与验证](skills/network-egress-audit/references/04-billing-and-verification.md) | 待验证、套餐生效和退款渠道 |
+| [05 · 账号生命周期](skills/network-egress-audit/references/05-account-lifecycle.md) | 开始使用、日常观察与变更留痕 |
+| [06 · 排障与申诉](skills/network-egress-audit/references/06-troubleshooting-and-appeals.md) | 按症状找官方入口与处理步骤 |
+| [07 · 一页检查清单](skills/network-egress-audit/references/07-quick-checklist.md) | 上手、日常、排障与申诉速查 |
 
 ## 先按现象判断
 
