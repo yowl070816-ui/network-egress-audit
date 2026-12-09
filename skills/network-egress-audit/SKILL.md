@@ -16,6 +16,13 @@ description: >-
 3. If Claude explicitly reports suspension or termination, direct the user to the [official appeal instructions](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals). If asked, draft a factual timeline for the user to submit through the official channel. Keep credentials, verification codes and identity documents out of the draft. For account-access or billing questions, point to [Claude support](https://support.claude.com/en/articles/9015913-how-to-get-support).
 4. Use the network workflow below when observed symptoms differ across authorized paths or suggest packet-size, routing, or name-resolution issues. Treat account status and network observations as separate evidence. Label the cause of a restriction unverified when the platform has supplied no case-specific reason.
 
+## Consult the matching reference
+
+- [Account case and evidence](references/01-account-case.md) for timeline reconstruction and causal uncertainty.
+- [Network environment](references/02-network-environment.md) and [usage logs](references/03-usage-and-logs.md) for connectivity and symptom evidence.
+- [Billing and verification](references/04-billing-and-verification.md) and [account lifecycle](references/05-account-lifecycle.md) for subscription status and maintenance.
+- [Troubleshooting and appeals](references/06-troubleshooting-and-appeals.md) for symptom-specific next steps. Use the [one-page checklist](references/07-quick-checklist.md) to summarize actions.
+
 ## Establish the baseline
 
 - Identify the device, OS, application, tunnel mode and version, active profile, destination, and expected egress per address family. Record split routing and expected DNS or media exceptions.
