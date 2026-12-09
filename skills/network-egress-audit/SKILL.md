@@ -1,13 +1,20 @@
 ---
 name: network-egress-audit
 description: >-
-  Audit an authorized proxy, VPN, or tunnel for IPv4 and IPv6 egress,
-  DNS routing, WebRTC address exposure, and path MTU faults. Use when
-  applications report inconsistent egress, media takes an unexpected path,
-  large transfers stall, or a new network configuration needs verification.
+  Triage Claude access, login, connection, and account-status issues using
+  official support and appeal information. Audit authorized proxies, VPNs,
+  or tunnels for DNS, WebRTC, IPv4/IPv6 egress, and path MTU when connection
+  evidence points to a network issue.
 ---
 
-# Network egress audit
+# Claude usage, account status, and connectivity
+
+## Triage Claude issues
+
+1. Capture the exact error, timestamp and time zone, product surface, and any official notice. Distinguish an explicit account restriction from a loading, sign-in, or network error. Record what changed immediately before the issue and what still works.
+2. For service failures, check [Claude status](https://status.claude.com/). For eligibility, check the user's actual location against the [supported regions policy](https://www.anthropic.com/legal/supported-regions). For sign-in problems, consult the [official login guide](https://support.claude.com/en/articles/13189465-log-in-to-your-claude-account).
+3. If Claude explicitly reports suspension or termination, direct the user to the [official appeal instructions](https://support.claude.com/en/articles/8241253-safeguards-warnings-and-appeals). If asked, draft a factual timeline for the user to submit through the official channel. Keep credentials, verification codes and identity documents out of the draft. For account-access or billing questions, point to [Claude support](https://support.claude.com/en/articles/9015913-how-to-get-support).
+4. Use the network workflow below when observed symptoms differ across authorized paths or suggest packet-size, routing, or name-resolution issues. Treat account status and network observations as separate evidence. Label the cause of a restriction unverified when the platform has supplied no case-specific reason.
 
 ## Establish the baseline
 
