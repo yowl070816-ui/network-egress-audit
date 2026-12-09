@@ -1,4 +1,4 @@
 interface:
-  display_name: "Network Egress Audit"
-  short_description: "Check network egress, address exposure, and path MTU"
-  default_prompt: "Use $network-egress-audit to diagnose inconsistent network egress or stalled transfers in my test environment."
+  display_name: "Claude Usage and Account Troubleshooting"
+  short_description: "Diagnose Claude access, account, and connection issues"
+  default_prompt: "Use $network-egress-audit to identify whether my Claude login issue is related to service status, my account, or my connection."
